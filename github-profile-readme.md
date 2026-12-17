@@ -97,15 +97,6 @@ Results-driven **Operations, Administration, Customer Experience, and Team Manag
 
 ---
 
-### GitHub Activity & Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8" alt="Top Languages" />
-</p>
-
----
-
 ### Let's Connect
 
 I'm always open to discussing **operations excellence, team leadership, Excel/MIS dashboards, and AI workflow automation**.
