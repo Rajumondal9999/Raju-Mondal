@@ -1,17 +1,13 @@
----
-title: Raju Mondal | Operations Leader
-description: Operations leader specializing in team management, MIS analytics, and AI productivity.
-theme: jekyll-theme-cayman
----
-
-<!-- ANIMATED HEADER BANNER (FIXED) -->
+<!-- ANIMATED HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=180&section=header&text=Raju%20Mondal&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Operations%20Leader%20%7C%20AI%20Productivity%20%7C%20MIS%20Analytics&descAlignY=60&descSize=18" width="100%" alt="Raju Mondal Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Raju%20Mondal&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Operations%20Leader%20%7C%20AI%20Productivity%20%7C%20Data%20%26%20MIS%20Analytics&descAlignY=62&descSize=18" width="100%" alt="Raju Mondal Header" />
 </p>
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=10%2B+Years+in+Operations+%26+Team+Management;Senior+Executive+(TL)+at+Wow!+Momo+Foods+Pvt.+Ltd.;Advanced+Excel+%26+MIS+Dashboard+Specialist;AI-Certified+Workflow+Automation+Enthusiast" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=10%2B+Years+in+Operations+%26+Team+Management;Senior+Executive+(TL)+at+Wow!+Momo+Foods+Pvt.+Ltd.;Advanced+Excel+%26+MIS+Dashboard+Specialist;AI-Certified+Workflow+Automation+Enthusiast" alt="Typing SVG" />
+  </a>
 </p>
 
 <!-- SOCIAL & CONTACT BADGES -->
@@ -23,36 +19,39 @@ theme: jekyll-theme-cayman
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Kolkata%2C%20India-00A86B?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=Rajumondal9999&label=Profile%20Views&color=6F42C1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=6F42C1&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### About Me
+### 👨‍💼 About Me
 
 Results-driven **Operations, Administration, Customer Experience, and Team Management** professional with **10+ years of experience** driving efficiency, SLA/KPI compliance, quality assurance, and cross-functional leadership.
 
-- **Currently working as:** Senior Executive (Team Leader) at **Wow! Momo Foods Pvt. Ltd.**
-- **Based in:** Newtown, Kolkata, West Bengal, India
-- **Certified in:** Artificial Intelligence Fundamentals & Office Productivity Automation
-- **Core Strength:** Turning raw operational data into actionable MIS dashboards & automated workflows
-- **Languages:** English (Fluent) • Hindi (Fluent) • Bengali (Native)
+- 🏢 **Currently working as:** Senior Executive (Team Leader) at **Wow! Momo Foods Pvt. Ltd.**
+- 📍 **Based in:** Newtown, Kolkata, West Bengal, India
+- 🤖 **Certified in:** Artificial Intelligence Fundamentals & Office Productivity Automation
+- 📊 **Core Strength:** Turning raw operational data into actionable MIS dashboards & automated workflows
+- 💬 **Languages:** English (Fluent) • Hindi (Fluent) • Bengali (Native)
 
 ---
 
-### Technical Skills & Productivity Stack
+### 🛠️ Technical Skills & Productivity Stack
 
 <p align="center">
+  <!-- Data & Analytics -->
   <img src="https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
   <img src="https://img.shields.io/badge/Pivot_Tables_%26_VLOOKUP-1D6F42?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Pivot Tables" />
   <img src="https://img.shields.io/badge/MIS_Dashboards-0078D4?style=for-the-badge&logo=power-bi&logoColor=white" alt="MIS" />
   <img src="https://img.shields.io/badge/Data_Analysis-4285F4?style=for-the-badge&logo=google-analytics&logoColor=white" alt="Data Analysis" />
   <br />
+  <!-- Office & Collaboration -->
   <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white" alt="MS Office" />
   <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace" />
   <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" alt="PowerPoint" />
   <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Outlook" />
   <br />
+  <!-- AI & Automation -->
   <img src="https://img.shields.io/badge/AI_Productivity_Tools-6E40C9?style=for-the-badge&logo=openai&logoColor=white" alt="AI Tools" />
   <img src="https://img.shields.io/badge/Workflow_Automation-FF6F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Automation" />
   <img src="https://img.shields.io/badge/RCA_%26_Quality_Audits-E91E63?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Quality" />
@@ -60,7 +59,7 @@ Results-driven **Operations, Administration, Customer Experience, and Team Manag
 
 ---
 
-### Career Highlights
+### 💼 Career Highlights
 
 | Timeline | Role | Organization | Key Impact |
 | :--- | :--- | :--- | :--- |
@@ -75,27 +74,27 @@ Results-driven **Operations, Administration, Customer Experience, and Team Manag
 
 ---
 
-### Key Achievements & Education
+### 🏆 Key Achievements & Education
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-#### Core Achievements
-- **10+ Years** of progressive multi-functional experience
-- Led & coached teams of **20+ professionals**
-- Managed **banking sector vendor projects** & nationwide dispatch
-- Deep expertise in **SLA/KPI management, RCA & MIS reporting**
-- Certified in **AI Fundamentals & Office Automation**
+#### 🌟 Core Achievements
+- ✔️ **10+ Years** of progressive multi-functional experience
+- ✔️ Led & coached teams of **20+ professionals**
+- ✔️ Managed **banking sector vendor projects** & nationwide dispatch
+- ✔️ Deep expertise in **SLA/KPI management, RCA & MIS reporting**
+- ✔️ Certified in **AI Fundamentals & Office Automation**
 
   </td>
   <td width="50%" valign="top">
 
-#### Education & Certifications
-- **MBA (Management)** — EIILM University *(2014)*
-- **BBA (Hons.)** — West Bengal University of Technology *(2012)*
-- **Artificial Intelligence Fundamentals**
-- **Office Productivity Automation**
+#### 🎓 Education & Certifications
+- 🎓 **MBA (Management)** — EIILM University *(2014)*
+- 🎓 **BBA (Hons.)** — West Bengal University of Technology *(2012)*
+- 📜 **Artificial Intelligence Fundamentals**
+- 📜 **Office Productivity Automation**
 
   </td>
   </tr>
@@ -103,7 +102,16 @@ Results-driven **Operations, Administration, Customer Experience, and Team Manag
 
 ---
 
-### Let's Connect
+### 📈 GitHub Activity & Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8" alt="Top Languages" />
+</p>
+
+---
+
+### 🤝 Let's Connect!
 
 I'm always open to discussing **operations excellence, team leadership, Excel/MIS dashboards, and AI workflow automation**.
 
@@ -116,7 +124,7 @@ I'm always open to discussing **operations excellence, team leadership, Excel/MI
   </a>
 </p>
 
-<!-- ANIMATED FOOTER WAVE (FIXED) -->
+<!-- ANIMATED FOOTER WAVE -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer" />
 </p>
